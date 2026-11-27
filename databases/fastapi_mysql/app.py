@@ -14,7 +14,7 @@ app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://127.0.0.1:5500"],
-    allow_methods=["GET", "POST", "PUT", "PATCH"],
+    allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"],
     allow_headers=["*"]
 )
 
@@ -28,7 +28,7 @@ def get_db():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="root",
+        password="Yogesh9595121@Y",
         database="student_db"
     )
 class User(BaseModel):
