@@ -9,8 +9,8 @@ CORS(app)
 db_config = {
     'host': 'localhost',
     'user': 'root',
-    'password': 'root',
-    'database': 'dev'
+    'password': 'Yogesh9595121@Y',
+    'database': 'yvd'
 }
 
 # Connect to MySQL

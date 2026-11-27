@@ -8,7 +8,7 @@ app = Flask(__name__)
 # =========================
 HOST = 'localhost'  # master endpoint
 USER = 'root'
-PASSWORD = 'root'
+PASSWORD = 'Yogesh9595121@Y'
 DB_NAME = 'dev'
 TABLE_NAME = 'users'
 
